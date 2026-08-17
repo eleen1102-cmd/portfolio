@@ -4,13 +4,22 @@ import styles from "./Navbar.module.css";
 //import {getImageUrl} from "../../utils";
 
 export const Navbar = () => {
-    return <nav className ={styles.navbar}>
+    const[menuOpen, setMenuOpen] = useState(false);
+    return (
+    <nav className ={styles.navbar}>
        <a className={styles.title}href="/">Portfolio</a>  
        <div className={styles.menu}>
         <img 
         className ={styles.menuBtn} 
-        src={"assets/nav/menuIcon.png"}alt="menu-button"/>
-        <ul className={styles.menuItems}>
+        src={ menuOpen 
+            ? "assets/nav/closeIcon (2).png" 
+            : "assets/nav/menuIcon.png"
+        }
+        alt="menu-button"
+        onClick={() => setMenuOpen(!menuOpen)}
+        />
+        <ul className={`${styles.menuItems} ${menuOpen && styles.menuOpen}`}
+        onClick={() => setMenuOpen(false)}>
             <li>
                 <a href="#about">About</a>
             </li>
@@ -26,7 +35,7 @@ export const Navbar = () => {
             
         </ul>
        </div>
-    </nav>;
+    </nav>);
     //a tag href takes us to the top of the page when portfolio is clicked
     //semantic html tag is like a div but has a specific name that lets the browser know what its function is
 };
