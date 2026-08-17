@@ -1,0 +1,42 @@
+@import "../../vars.css";
+
+/* recall class selectors! */
+.navbar {
+    /* styles for the navbar */
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 61px;
+    z-index: 2;
+    margin: 0 10%;
+}
+
+.title {
+    /* styles for the title link */
+    font-size: 30px;
+    font-weight: 600;
+    text-decoration: none;
+    color: var(--color-text);
+    /* above is using the vars we defined. easier to redesign website using variables */
+}
+
+.menu {
+    /* styles for the menu container */
+    display: flex;
+}
+
+.menuItems {
+    /* styles for the menu items */
+    display: flex;
+    gap: 47px;
+    list-style: none;
+}
+
+.menuItems a {
+    /* styles for the menu links */
+    font-size: 25px;
+    color: var(--color-text);
+    text-decoration: none;
+
+}
