@@ -1,0 +1,10 @@
+@import "./vars.css"; 
+/* since we're using css variables we need to import */
+
+.App{
+    background-color: var(--color-bg);
+    width: 100%;
+    height: 100%;
+
+    color: white;
+}
