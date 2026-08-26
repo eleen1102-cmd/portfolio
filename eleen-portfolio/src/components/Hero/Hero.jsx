@@ -11,7 +11,7 @@ export const Hero = () => {
             </p>
             <a href="mailto:eleen1102@gmail.com" className={styles.contactBtn}>Contact Me</a>
         </div>
-        <img src="assets\heroImage.png" alt="hero-image" className={styles.heroImg}/>
+        <img src="assets\eleen-icon.png" alt="eleen-image" className={styles.heroImg}/>
         <div className={styles.topBlur} />
         <div className={styles.bottomBlur} />
     </section>;
