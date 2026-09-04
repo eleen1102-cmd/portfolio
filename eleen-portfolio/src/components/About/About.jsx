@@ -17,7 +17,7 @@ export const About = () => {
                 <div className={styles.aboutItemText}>
                     <h3>Software Developer</h3>
                     <p>
-                        I'm a software developer with experience in building websites, games, and .
+                        I'm a software developer with experience in building websites, games, and tools.
                     </p>
                 </div>
             </li>

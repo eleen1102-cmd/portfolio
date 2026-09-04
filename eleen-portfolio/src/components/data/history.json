@@ -1,28 +1,11 @@
 [
   {
-    "role": "Software Engineer",
-    "organisation": "Google",
-    "startDate": "Sept, 2022",
+    "role": "Junior Programmer",
+    "organisation": "DragonJar Studios",
+    "startDate": "Jul, 2026",
     "endDate": "Present",
-    "experiences": ["Worked on Google Maps", "Reduced load times by 50%"],
-    "imageSrc": "assets/history/google.png"
-  },
-  {
-    "role": "UI Designer",
-    "organisation": "Microsoft",
-    "startDate": "Aug, 2021",
-    "endDate": "Aug, 2022",
-    "experiences": ["Worked on Windows 11", "Designed the control panel"],
-    "imageSrc": "assets/history/microsoft.png"
-  },
-  {
-    "role": "SWE Intern",
-    "organisation": "Netflix",
-    "startDate": "Apr, 2020",
-    "endDate": "Jun, 2020",
-    "experiences": [
-      "Worked on component library",
-      "Helped create UI components" ],
-    "imageSrc": "assets/history/netflix.png"
+    "experiences": ["Worked with a team of artists, programmers, designers, etc. to create a 3D game", "Advanced my knowledge of OOP and Unreal Engine", "Programmed and debugged features for the game"],
+    "imageSrc": "assets/history/dragonJar-logo.png"
   }
+
 ]

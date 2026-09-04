@@ -16,15 +16,19 @@
     "imageSrc": "assets/skills/node.png"
   },
   {
-    "title": "GraphQL",
-    "imageSrc": "assets/skills/graphql.png"
+    "title": "Java",
+    "imageSrc": "assets/skills/java-logo.png"
   },
   {
-    "title": "MongoDB",
-    "imageSrc": "assets/skills/mongodb.png"
+    "title": "Python",
+    "imageSrc": "assets/skills/python-logo.png"
   },
   {
-    "title": "Figma",
-    "imageSrc": "assets/skills/figma.png"
+    "title": "Unreal Engine",
+    "imageSrc": "assets/skills/unreal-logo.png"
+  },
+  {
+    "title": "Unity",
+    "imageSrc": "assets/skills/unity-logo.png"
   }
 ]
