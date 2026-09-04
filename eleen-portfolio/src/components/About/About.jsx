@@ -15,9 +15,9 @@ export const About = () => {
             <li className={styles.aboutItem}>
                 <img src = "assets/about/cursorIcon (1).png" alt="Cursor Icon" />
                 <div className={styles.aboutItemText}>
-                    <h3>Frontend Developer</h3>
+                    <h3>Software Developer</h3>
                     <p>
-                        I'm a frontend developer with experience in building and optimizing sites.
+                        I'm a software developer with experience in building websites, games, and .
                     </p>
                 </div>
             </li>
