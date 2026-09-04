@@ -2,16 +2,16 @@
   {
     "title": "Rhythm Jam",
     "imageSrc": "assets/projects/project.png",
-    "description": "This is a project made to learn the latest languages by building an app.",
-    "skills": ["React", "Express", "Node"],
+    "description": "Created a 3 level playable rhythm game with a team using Java.",
+    "skills": ["Java", "Trello"],
     "demo": "https://www.example.com",
     "source": "https://www.github.com"
   },
   {
     "title": "Pomodoro Timer",
     "imageSrc": "assets/projects/project.png",
-    "description": "This is a project made to learn the latest languages by building an app.",
-    "skills": ["React", "Express", "Node", "Sass"],
+    "description": "Programmed a customizable study timer with a Pomodoro timer.",
+    "skills": ["HTML", "JS", "CSS"],
     "demo": "https://www.example.com",
     "source": "https://www.github.com"
   },
@@ -19,23 +19,23 @@
     "title": "Flappy Bird Clone",
     "imageSrc": "assets/projects/project.png",
     "description": "This is a project made to learn the latest languages by building an app.",
-    "skills": ["React", "Express", "Node"],
+    "skills": ["C#", "Unity", "Github"],
     "demo": "https://www.example.com",
     "source": "https://www.github.com"
   },
   {
     "title": "Bits 'n Pieces",
     "imageSrc": "assets/projects/project.png",
-    "description": "This is a project made to learn the latest languages by building an app.",
-    "skills": ["React", "Express", "Node"],
+    "description": "Worked in a group to create an interactive puzzle game!",
+    "skills": ["Java"],
     "demo": "https://www.example.com",
     "source": "https://www.github.com"
   },
   {
     "title": "Dress Up Game",
     "imageSrc": "assets/projects/project.png",
-    "description": "This is a project made to learn the latest languages by building an app.",
-    "skills": ["React", "Express", "Node"],
+    "description": "Created a 2000’s inspired dress up game!",
+    "skills": ["Python", "Pygame"],
     "demo": "https://www.example.com",
     "source": "https://www.github.com"
   }
