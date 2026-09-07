@@ -24,18 +24,18 @@ export const About = () => {
             <li className={styles.aboutItem}>
                 <img src = "assets/about/serverIcon (1).png" alt="Server Icon"/>
                 <div className={styles.aboutItemText}>
-                    <h3>Backend Developer</h3>
+                    <h3>Schulich Leader Scholarship</h3>
                     <p>
-                        I have experience developing fast and optimized backend systems and APIs.
+                        I have been awarded this scholarship, worth $100,000, for my academic excellence and leadership skills.
                     </p>
                 </div>
             </li>
             <li className={styles.aboutItem}>
                 <img src = "assets/about/uiIcon (1).png" alt="UI Icon"/>
                 <div className={styles.aboutItemText}>
-                    <h3>UI Designer</h3>
+                    <h3>Computer Science Student</h3>
                     <p>
-                        I have designed multiple landing pages and have created designs as well.
+                        I am in my second year of Computer Science at York University.
                     </p>
                 </div>
             </li>
