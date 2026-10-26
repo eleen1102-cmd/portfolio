@@ -7,35 +7,35 @@ export const About = () => {
     {/* id "about" allows us to navigate to about screen when clicking about on nav screen. see Navbar.jsx*/}
     <h2 className={styles.title}>About</h2>
     <div className={styles.content}>
-        <img src= "assets/about/aboutImage.png" 
+        <img src= "/assets\about\laptop-icon.png" 
         alt="About Image" 
         className={styles.aboutImage}
         />
         <ul className={styles.aboutItems}>
             <li className={styles.aboutItem}>
-                <img src = "assets/about/cursorIcon (1).png" alt="Cursor Icon" />
+                <img className={styles.aboutItemIcon} src = "\assets\about\mouse-icon.png" alt="Cursor Icon" />
                 <div className={styles.aboutItemText}>
-                    <h3>Frontend Developer</h3>
+                    <h3>Software Developer</h3>
                     <p>
-                        I'm a frontend developer with experience in building and optimizing sites.
+                        I'm a software developer with experience in building websites, games, and tools.
                     </p>
                 </div>
             </li>
             <li className={styles.aboutItem}>
-                <img src = "assets/about/serverIcon (1).png" alt="Server Icon"/>
+                <img className={styles.aboutItemIcon} src = "assets\about\award-icon.png" alt="Server Icon"/>
                 <div className={styles.aboutItemText}>
-                    <h3>Backend Developer</h3>
+                    <h3>Schulich Leader Scholarship</h3>
                     <p>
-                        I have experience developing fast and optimized backend systems and APIs.
+                        I have been awarded this scholarship,worth $100,000, for my academic excellence and leadership skills.
                     </p>
                 </div>
             </li>
             <li className={styles.aboutItem}>
-                <img src = "assets/about/uiIcon (1).png" alt="UI Icon"/>
+                <img className={styles.aboutItemIcon} src = "assets\about\code-icon.png" alt="UI Icon"/>
                 <div className={styles.aboutItemText}>
-                    <h3>UI Designer</h3>
+                    <h3>Computer Science Student</h3>
                     <p>
-                        I have designed multiple landing pages and have created designs as well.
+                        I am in my second year of Computer Science at York University.
                     </p>
                 </div>
             </li>

@@ -23,11 +23,13 @@ export const ProjectCard = ({
                 </ul>
                 <div className={styles.links}>
                     <a href={demo} className={styles.link}>
-                        Demo
+                        Video
                         </a>
-                    <a href={source} className={styles.link}>
-                        Source
-                        </a>
+                    {source && (  // if source exists, then show the button
+                 <a href={source} className={styles.link}>
+                    Source
+                </a>
+)}
                 </div>
                 </div>
     );

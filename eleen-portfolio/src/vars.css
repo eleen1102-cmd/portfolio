@@ -1,11 +1,17 @@
  /* defining variables in css */
  :root {
     /* colours */
-    --color-text: #fff;
+    --color-text: #f8f8ff;
+    --color-primary: #9966cc;
+    --color-secondary: #634285;
+    --color-dark: #7850a0;
+    --color-bg: #9966cc;
+
+    /*    --color-text: #fff;
     --color-primary: #576cbc;
     --color-secondary: #19376d;
     --color-dark: #0b2447;
-    --color-bg: #04152d;
+    --color-bg: #04152d; */
     
     /* fonts */
     --font-roboto: "Roboto";

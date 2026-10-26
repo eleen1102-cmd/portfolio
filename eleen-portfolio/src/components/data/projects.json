@@ -1,26 +1,42 @@
 [
   {
-    "title": "Project A",
-    "imageSrc": "assets/projects/project.png",
-    "description": "This is a project made to learn the latest languages by building an app.",
-    "skills": ["React", "Express", "Node"],
-    "demo": "https://www.example.com",
-    "source": "https://www.github.com"
+    "title": "Rhythm Jam",
+    "imageSrc": "assets/projects/rhythm-jam-img.png",
+    "description": "Created a 3 level playable rhythm game with a team using Java.",
+    "skills": ["Java", "Trello"],
+    "demo": "https://drive.google.com/file/d/1Gdq8tmR0oBYxhXhVDUhxgfzwIk0h9-Sj/view?usp=sharing"
+
   },
   {
-    "title": "Project B",
-    "imageSrc": "assets/projects/project.png",
-    "description": "This is a project made to learn the latest languages by building an app.",
-    "skills": ["React", "Express", "Node", "Sass"],
-    "demo": "https://www.example.com",
-    "source": "https://www.github.com"
+    "title": "Pomodoro Timer",
+    "imageSrc": "assets/projects/pomodoro-timer-img.png",
+    "description": "Programmed a customizable study timer with a Pomodoro timer.",
+    "skills": ["HTML", "JS", "CSS"],
+    "demo": "https://drive.google.com/file/d/1SRUvWnCth2cu92HpmCV9UKFRRan_fKVb/view?usp=sharing"
+  
   },
   {
-    "title": "Project C",
-    "imageSrc": "assets/projects/project.png",
-    "description": "This is a project made to learn the latest languages by building an app.",
-    "skills": ["React", "Express", "Node"],
-    "demo": "https://www.example.com",
-    "source": "https://www.github.com"
+    "title": "Flappy Bird Clone",
+    "imageSrc": "assets/projects/flappy-bird-img.png",
+    "description": "A replica of the popular game Flappy Bird, created using C# and Unity.",
+    "skills": ["C#", "Unity", "Github"],
+    "demo": "https://drive.google.com/file/d/1v1oPyHJuKLqmpCXdvLGHJz0lxKFaGCnh/view?usp=sharing",
+    "source": "https://github.com/eleen1102-cmd/flappy-bird-eleen"
+  },
+  {
+    "title": "Bits 'n Pieces",
+    "imageSrc": "assets/projects/bits-n-pieces-img.png",
+    "description": "Worked in a group to create an interactive puzzle game!",
+    "skills": ["Java"],
+    "demo": "https://drive.google.com/file/d/1kzNM9gKVgcO3zy6zsXA9Eci5qDIufZ_o/view?usp=sharing"
+
+  },
+  {
+    "title": "Dress Up Game",
+    "imageSrc": "assets/projects/fairy-dress-up-img.png",
+    "description": "Created a 2000’s inspired dress up game!",
+    "skills": ["Python", "Pygame"],
+    "demo": "https://drive.google.com/file/d/1rdofMHSy8ohg9ZdsF_pg7cq2j7fvfXrD/view?usp=sharing"
+
   }
 ]
