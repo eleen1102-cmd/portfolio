@@ -40,9 +40,15 @@
     text-decoration: none;
 
 }
+/* Desktop navigation */
+.menuBtn {
+    display: none;
+}
+
+
 @media screen and (max-width: 830px){
     .navbar {
-        flex-direction: column;
+        flex-direction: row;
         align-items: flex-start;
         
     }
