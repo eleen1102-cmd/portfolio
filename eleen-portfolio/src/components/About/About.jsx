@@ -7,13 +7,13 @@ export const About = () => {
     {/* id "about" allows us to navigate to about screen when clicking about on nav screen. see Navbar.jsx*/}
     <h2 className={styles.title}>About</h2>
     <div className={styles.content}>
-        <img src= "assets\about\laptop-icon.png" 
+        <img src= "/assets\about\laptop-icon.png" 
         alt="About Image" 
         className={styles.aboutImage}
         />
         <ul className={styles.aboutItems}>
             <li className={styles.aboutItem}>
-                <img className={styles.aboutItemIcon} src = "assets\about\mouse-icon.png" alt="Cursor Icon" />
+                <img className={styles.aboutItemIcon} src = "\assets\about\mouse-icon.png" alt="Cursor Icon" />
                 <div className={styles.aboutItemText}>
                     <h3>Software Developer</h3>
                     <p>
