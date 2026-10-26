@@ -13,7 +13,7 @@ export const About = () => {
         />
         <ul className={styles.aboutItems}>
             <li className={styles.aboutItem}>
-                <img src = "assets/about/cursorIcon (1).png" alt="Cursor Icon" />
+                <img className={styles.aboutItemIcon} src = "assets\about\mouse-icon.png" alt="Cursor Icon" />
                 <div className={styles.aboutItemText}>
                     <h3>Software Developer</h3>
                     <p>
@@ -22,16 +22,16 @@ export const About = () => {
                 </div>
             </li>
             <li className={styles.aboutItem}>
-                <img src = "assets/about/serverIcon (1).png" alt="Server Icon"/>
+                <img className={styles.aboutItemIcon} src = "assets\about\award-icon.png" alt="Server Icon"/>
                 <div className={styles.aboutItemText}>
                     <h3>Schulich Leader Scholarship</h3>
                     <p>
-                        I have been awarded this scholarship, worth $100,000, for my academic excellence and leadership skills.
+                        I have been awarded this scholarship,worth $100,000, for my academic excellence and leadership skills.
                     </p>
                 </div>
             </li>
             <li className={styles.aboutItem}>
-                <img src = "assets/about/uiIcon (1).png" alt="UI Icon"/>
+                <img className={styles.aboutItemIcon} src = "assets\about\code-icon.png" alt="UI Icon"/>
                 <div className={styles.aboutItemText}>
                     <h3>Computer Science Student</h3>
                     <p>
