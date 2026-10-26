@@ -9,6 +9,9 @@
     box-shadow: 0 16px 14px 0 #04152d;
     padding: 18px 24px;
     max-width: 345px;
+    min-height: 520px;
+    box-sizing: border-box;
+    
 }
 
 .image {
@@ -41,15 +44,18 @@
     font-size: 25px;
     font-weight: 400;
     border-radius: 100px;
+    
     background: var(--color-dark);
     padding: 2px 22px;
 }
 
 .links {
     width: 100%;
-    margin-top: 26px;
+    margin-top: 20px;
     display: flex;
-    justify-content: space-around;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
 
 }
 
