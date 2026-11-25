@@ -26,7 +26,7 @@ export const About = () => {
                 <div className={styles.aboutItemText}>
                     <h3>Schulich Leader Scholarship</h3>
                     <p>
-                        I have been awarded this scholarship,worth $100,000, for my academic excellence and leadership skills.
+                        I have been awarded this scholarship, worth $100,000, for my academic excellence and leadership skills.
                     </p>
                 </div>
             </li>

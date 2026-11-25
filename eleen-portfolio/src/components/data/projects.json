@@ -10,7 +10,7 @@
   {
     "title": "Pomodoro Timer",
     "imageSrc": "assets/projects/pomodoro-timer-img.png",
-    "description": "Programmed a customizable study timer with a Pomodoro timer.",
+    "description": "Programmed a customizable study tool with a Pomodoro timer.",
     "skills": ["HTML", "JS", "CSS"],
     "demo": "https://drive.google.com/file/d/1SRUvWnCth2cu92HpmCV9UKFRRan_fKVb/view?usp=sharing"
   

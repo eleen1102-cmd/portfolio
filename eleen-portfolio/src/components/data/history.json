@@ -1,10 +1,18 @@
 [
   {
+    "role": "Software Developer",
+    "organisation": "Chatforce",
+    "startDate": "Nov 2026",
+    "endDate": "Present",
+    "experiences": ["Create and design interactive games using AI-assisted development tools on the Chatforce platform.", "Contribute to new features such as a tileset system and more intelligent, user friendly AI.", "Identify issues and potential improvements in the development process."],
+    "imageSrc": "assets/history/chatforce-logo.png"
+  },
+    {
     "role": "Junior Programmer",
     "organisation": "DragonJar Studios",
     "startDate": "Jul 2026",
-    "endDate": "Present",
-    "experiences": ["Worked with a team of artists, programmers, designers, etc. to create a 3D game", "Advanced my knowledge of OOP and Unreal Engine", "Programmed and debugged features for the game"],
+    "endDate": "Nov 2026",
+    "experiences": ["Developed a ledge-climbing ability and puzzle system for a 3D game using Unreal Engine 5.", "Implemented and configured the Ninja GAS (Gameplay Ability System) plugin for player movement and interaction.", "Collaborated with a multidisciplinary team of programmers, artists, and designers to develop the game."],
     "imageSrc": "assets/history/dragonJar-logo.png"
   }
 
