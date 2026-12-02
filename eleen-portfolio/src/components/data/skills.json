@@ -7,6 +7,10 @@
     "title": "CSS",
     "imageSrc": "assets/skills/css.png"
   },
+      {
+    "title": "C",
+    "imageSrc": "assets/skills/c_logo.png"
+  },
   {
     "title": "React",
     "imageSrc": "assets/skills/react.png"
